@@ -1,0 +1,36 @@
+{
+  "name": "post'd",
+  "short_name": "post'd",
+  "start_url": "https://postd.base44.app/",
+  "display": "standalone",
+  "theme_color": "#FFC0CB",
+  "background_color": "#FFFFFF",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/yourusername/postd-pwa/main/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/yourusername/postd-pwa/main/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "https://raw.githubusercontent.com/yourusername/postd-pwa/main/screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/yourusername/postd-pwa/main/screenshot-mobile.png",
+      "sizes": "720x1280",
+      "type": "image/png"
+    }
+  ]
+}
